@@ -4,4 +4,6 @@ This section will explain how to use this framework step-by-step. It functions a
 
 It is recommended to read the tutorial on the [GitHub wiki page](https://github.com/ddbnl/ez_term/wiki), as screenshots are included with the examples there.
 
-The tutorial continues with [Project structure](#project_structure).
+# Continue
+
+The general tutorial continues with: [[Project structure|Tutorial-Project-Structure]].
