@@ -11,7 +11,7 @@ label in the middle of the screen, like this:
 4   5
 ```
 We could most easily accomplish this using a float layout with position hints:
-```
+```YAML
 - <FloatLabel@Label>:
     auto_scale: true, true
 
@@ -49,7 +49,7 @@ All the positioning is taken care of for us; even if the window resizes these re
 You can also specify an offset with positions hints, for example 'right: 0.2' means 20% of
 the right side of the parent. So if the parent is 10 wide, 'right: 0.2' resolves to the x
 position '2'. Let's use position hints with offsets to create a label that is slightly off-center:
-```
+```YAML
 - Layout:
     mode: float
     - Label:
@@ -62,7 +62,7 @@ position '2'. Let's use position hints with offsets to create a label that is sl
 
 
 Float mode also allows you to hardcode positions:
-```
+```YAML
 - Layout:
     mode: float
     - Label:
