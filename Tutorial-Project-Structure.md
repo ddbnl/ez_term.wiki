@@ -28,11 +28,11 @@ called 'ui':
 ```
 Then you would declare the environment variable like this:
 - On Linux:
-```
+```SHELL
 export EZ_FOLDER="/path/to/project/ui"
 ```
 - On Windows:
-```
+```POWERSHELL
 $env:EZ_FOLDER="C:\path\to\project\ui"
 ```
 Note that the path should be a full path, not a relative one. Once we have one or more .ez files
@@ -44,7 +44,7 @@ and we set the environment variable, we can move on to the Rust code.
 We have our .ez files describing what our UI should look like. Now we need a rust module
 that will initialize the UI and start it. It makes sense for this to be main.rs, but it does
 not have to be. Here is what the the module should contain at an absolute minimum:
-```
+```RUST
 use ez_term::*;
 
 fn main() {
