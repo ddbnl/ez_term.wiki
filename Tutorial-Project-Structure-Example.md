@@ -7,11 +7,11 @@ how to create an actual UI in detail (for which we can use the project we are no
 **Step 1: Create a new cargo project:**
 
 We'll create a new Rust project first using cargo. Feel free to choose another name.
-```
+```SHELL
 cargo-new ez_term_test
 ```
 In cargo.toml include the framework as a dependency (if you are copy pasting this, fill in the latest version of the dependency):
-```
+```CARGO
 [dependencies]
 ez_term = "0.1.0"
 ```
@@ -33,7 +33,7 @@ you choose the default names your project folder now looks like this:
 In the 'ui.ez' file write or copy the below config to create a small 'hello world'
 UI (don't worry if the syntax of the .ez file is still unfamiliar, we'll dive into it in the
 next chapter):
-```
+```YAML
 - Layout:
     mode: box
     orientation: horizontal
@@ -50,7 +50,7 @@ next chapter):
 We now have a UI definiton in the .ez file. We will need to initialize it in a rust module.
 We will use the existing 'main.rs' to initialize and run the UI. Modify 'main.rs' to look like
 this:
-```
+```RUST
 use ez_term::*;
 
 fn main() {
@@ -64,16 +64,16 @@ fn main() {
 
 First we let cargo know where our .ez files can be found through an environment variable:
 - On Linux:
-```
+```SHELL
 export EZ_FOLDER="/path/to/ez_term_test/ui"
 ```
 - On Windows:
-```
+```POWERSHELL
 $env:EZ_FOLDER="C:\path\to\ez_term_test\ui"
 ```
 Make sure you use a full path. Cargo needs to know the location of our .ez files so it can merge
 them into the binary. Now run the following cargo command in any OS terminal:
-```
+```SHELL
 cargo run
 ```
 You should you be able to see the 'hello world' UI! Press Escape to quit.
