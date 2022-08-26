@@ -4,7 +4,7 @@ Tab mode creates tabs for you based on child layouts. This means that in tab mod
 add other layouts, not individual widgets. The root layout cannot be tab mode. A tab header button will automatically be created for
 each child layout using the 'tab_name' property of the child layout as a tab name. If the 'tab_name'
 property is not set, the child ID is used. Here is an example with three tabs:
-```
+```YAML
 - Layout:
     mode: box
     orientation: vertical
