@@ -4,8 +4,8 @@ Like everything in EzTerm, the language syntax is designed to be simple to use. 
 things you can do in EzLang: define widgets (or widget templates) and set properties on those
 widgets. For example, you define a label, and then set the text property on it. The result is a
 label displaying your text on screen. Here is an example of defining a label widget and setting
-its' text property:
-```
+its text property:
+```YAML
 - Label:
     text: Hello world!
 ```
@@ -19,7 +19,7 @@ four space indentations are mandatory for each level.
 The above example is not yet complete, because every widget must defined inside of a layout.
 A layout can also be defined inside of another layout, or it can be the root layout.
 Every EzTerm project must contain exactly one root layout. Let's update the example and place the Label in a layout:
-```
+```YAML
 - Layout:
     mode: box
     - Label:
@@ -32,7 +32,7 @@ Now we can run the example:
 
 This example contained only one Layout (the root). Here is an example of nested layouts
 creating two labels (note we still have only one root layout):
-```
+```YAML
 - Layout:
     mode: box
     orientation: horizontal
@@ -69,7 +69,7 @@ Don't worry if the other properties look unfamiliar, we'll learn more about them
 for now we are just discussing the basics of the syntax.
 
 EzLang allows empty lines anywhere, and comments that starts with '//':
-```
+```YAML
 - Layout:
 
     // Comments are allowed!
