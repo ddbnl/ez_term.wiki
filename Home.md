@@ -8,7 +8,9 @@ If you are new to EzTerm, it is recommended to at least read the [Project struct
 
 Once you are familiar with the basics and are working on your own projects, you can use the [Reference](#reference) section to look up any details.
 
-To start with the general tutorial, continue to [Project structure](#structure).
+## Tutorial
+
+To start with the general tutorial, go to [[Tutorial start|Tutorial-start]].
 
 ## Table of contents:
 
