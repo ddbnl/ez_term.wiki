@@ -4,7 +4,7 @@ In Box mode objects are placed from left to right (orientation: horizontal) or t
 (orientation: vertical). This is the simplest layout mode and is useful in many scenarios. An
 example of a vertical box mode layout could be a menu (a set of buttons placed under one
 another):
-```
+```YAML
 - <CustomButton@Button>:
     fg_color: yellow
     bg_color: blue
@@ -28,7 +28,7 @@ It can often be useful to nest Box layouts in other Box layouts to divide the sc
 rectangles. Let's say for example we want two menus, one on the left side of the screen and one
 on the right. We could divide the screen horizontally with a Box layout, and then add two
 vertical Box layouts (one menu for each side of the screen):
-```
+```YAML
 - <CustomButton@Button>:
     fg_color: yellow
     bg_color: blue
