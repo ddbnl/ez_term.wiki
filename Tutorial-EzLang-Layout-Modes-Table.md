@@ -32,7 +32,7 @@ Here is an example of creating a Sudoku cell using a table layout. We will recre
 9 - 4
 ```
 
-```
+```YAML
 - <SudokuLabel@Label>:
     text: -
     size_hint: none, none
