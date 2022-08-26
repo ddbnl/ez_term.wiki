@@ -22,7 +22,7 @@ Here is an example: we have labels of different sizes and we want to place them 
 in a layout, trying not to waste space. Instead of coming up with a complex solution, we just
 let the stack layout do the work for us. We want the widgets stacked left-to-right,
 top-to-bottom:
-```
+```YAML
 - <CustomLabel@Label>:
     auto_scale: true, true
     border: true
