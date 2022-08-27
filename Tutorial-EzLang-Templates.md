@@ -1,5 +1,3 @@
-# Templates
-
 We'll now take a look at templates, because we'll often use them in upcoming tutorial examples. Don't
 worry about the unfamiliar properties we'll use, they will be explained in sections to come,
 for now just get an impression of what EzLang looks like, and how to create templates.
