@@ -1,5 +1,3 @@
-# Box mode
-
 In Box mode objects are placed from left to right (orientation: horizontal) or top to bottom
 (orientation: vertical). This is the simplest layout mode and is useful in many scenarios. An
 example of a vertical box mode layout could be a menu (a set of buttons placed under one
