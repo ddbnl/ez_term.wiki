@@ -1,5 +1,3 @@
-# Layout modes
-
 You may have noted the "mode" property of the Layouts; this is one of the most important
 properties to learn about, because it does most of the heavy lifting in the framework. One of
 the advantages of EzTerm is that you don't have to hardcode your widget positions and sizes and
