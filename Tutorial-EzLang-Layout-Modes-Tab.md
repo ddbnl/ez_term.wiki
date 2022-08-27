@@ -1,5 +1,3 @@
-# Tab mode layouts
-
 Tab mode creates tabs for you based on child layouts. This means that in tab mode, you can only
 add other layouts, not individual widgets. The root layout cannot be tab mode. A tab header button will automatically be created for
 each child layout using the 'tab_name' property of the child layout as a tab name. If the 'tab_name'
