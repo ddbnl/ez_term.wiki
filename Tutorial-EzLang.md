@@ -1,5 +1,3 @@
-# Ez language
-
 With EzTerm, the UI is defined in the .ez files, using a YAML(ish) type syntax called EzLang.
 EzLang is used to define layouts and widgets. Widgets are the actual content of your UI, and
 layouts give you control over how to display them (while taking tedious tasks such as manual
