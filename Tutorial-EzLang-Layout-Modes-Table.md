@@ -1,5 +1,3 @@
-# Table mode
-
 Table mode divides widgets into rows and columns. You must specify how many rows or columns you
 want, or both. If you specify the amount of columns, the table will grow the amount of rows to
 fit all the widgets. If you specify the amount of rows, then the amount of columns will grow.
