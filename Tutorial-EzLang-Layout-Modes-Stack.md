@@ -1,5 +1,3 @@
-# Stack mode
-
 Stack mode stacks widgets inside of the layout according to the primary and secondary
 orientation. This can be useful if you want a bunch of widgets to fit into a layout
 efficiently (especially useful if the widgets are many different sizes). Unlike box mode
