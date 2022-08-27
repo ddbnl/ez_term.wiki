@@ -1,5 +1,3 @@
-# EzLang - Basics
-
 Like everything in EzTerm, the language syntax is designed to be simple to use. There are only two
 things you can do in EzLang: define widgets (or widget templates) and set properties on those
 widgets. For example, you define a label, and then set the text property on it. The result is a
