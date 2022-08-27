@@ -1,9 +1,4 @@
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/40169436/187050685-f10e627f-2048-47c3-8336-1aee2d11e70b.png">
-</p>
-
-
-## Introduction
+# EzTerm Introduction
 
 A terminal-UI framework focussed on simplicity. Create interfaces through YAML-ish config files using smart-layouts and basic widgets. No need to specify specific sizes or positions (unless you want to) and no need to write code except for callbacks. Focus on coding your app, not the UI.
 
