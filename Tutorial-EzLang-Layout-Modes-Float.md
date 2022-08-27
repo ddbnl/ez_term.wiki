@@ -1,5 +1,3 @@
-# Float mode layouts
-
 In float mode, widgets can be placed freely anywhere in the layout. This mode does not have any
 orientations. Placing widgets can be done using hardcoded positions, or using position hints.
 Positions hints are suggestions for where you want to place your widgets; the framework will
