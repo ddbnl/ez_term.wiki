@@ -1,5 +1,3 @@
-# Project stucture - Minimal example
-
 Now that we know the structure of an EzTerm project, we'll create the smallest working example
 possible to get the structure into our fingers. After that we will move on to explain
 how to create an actual UI in detail (for which we can use the project we are now creating).
