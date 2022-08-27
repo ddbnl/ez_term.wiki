@@ -1,5 +1,3 @@
-# The structure of an EzTerm project
-
 First we will learn how to prepare an EzTerm project; it consists of three parts:
 - UI config files (files with the '.ez' extension)
 - UI Rust module(s)
