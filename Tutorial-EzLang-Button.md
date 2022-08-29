@@ -67,6 +67,14 @@ Here are a few cropped examples with screenshots (see 'examples' for the full fu
         auto_scale: true, true
         valign: middle
 ```
+```RUST
+let change_label_callback = |context: Context| {
+    let state = context.state_tree.get_mut("my_label").as_label_mut();
+    state.set_text("Button was clicked!".to_string());
+    state.update(context.scheduler);
+    false
+};
+```
 
 ![button_4](https://user-images.githubusercontent.com/40169436/187184766-69bf1e2f-8d81-4896-8132-fb807b4ed675.gif)
 
