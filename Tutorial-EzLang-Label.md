@@ -10,6 +10,7 @@ Fully formatted text and justify options are on the roadmap with priority.
 
 Here are a few cropped examples with screenshots (see 'examples' for the full functional EzLang/code):
 
+### Scaled label
 ```YAML
 // This is a label with auto scale enabled. This way it will not take up any more space than needed.
 // Keep in mind that since auto scale width is enabled, the label will always be height 1. In the next example
@@ -22,7 +23,7 @@ Here are a few cropped examples with screenshots (see 'examples' for the full fu
 
 ![label_example_1](https://user-images.githubusercontent.com/40169436/187167194-a14d8d46-10a7-4ec7-abf8-352f8395b18b.png)
 
-
+### Scrolled, vertically growing label from text file
 ```YAML
 // This label loads a large dummy text from a file. We want the label to fit the text, so we want it to grow. We
 // can accomplish this by fixing the width to the width of the layout (already true due to default
@@ -39,6 +40,7 @@ Here are a few cropped examples with screenshots (see 'examples' for the full fu
 
 ![label_example_2](https://user-images.githubusercontent.com/40169436/187167219-bae7753d-c3e3-46a7-9e4e-23d825ed559d.png)
 
+### Centered label
 ```YAML
 // This label is centered. In order to center we have to scale the label, because if the label takes up the full
 // width of the layout, it cannot be centered.
@@ -51,6 +53,7 @@ Here are a few cropped examples with screenshots (see 'examples' for the full fu
 
 ![label_example_3](https://user-images.githubusercontent.com/40169436/187167281-47c1c8c4-72e9-4c86-a81b-f20b50f9ddd8.png)
 
+### Colored text label
 ```YAML
 // This label has colored text through fg_color
 - Label:
