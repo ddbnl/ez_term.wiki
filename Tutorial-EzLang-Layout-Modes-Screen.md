@@ -82,7 +82,9 @@ fn to_screen_two_callback(context: Context) -> bool {
 This example used a button callback, but it could of course be any kind of callback or
 scheduled task.
 
+![19_ez_lang_screenmode](https://user-images.githubusercontent.com/40169436/187161112-5e0c1a73-a92a-4f5a-9242-e855657446be.gif)
+
 
 # Continue
 
-The general tutorial continues with: [[EzLang Screen mode layouts|Tutorial-EzLang-Layout-Scrolling]].
+The general tutorial continues with: [[EzLang Layout Scrolling|Tutorial-EzLang-Layout-Scrolling]].
