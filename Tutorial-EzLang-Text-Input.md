@@ -67,35 +67,29 @@ Here are a few cropped examples with screenshots (see 'examples' for the full fu
 
 ```
 ```RUST
-    // First we write the mirroring on_value_change callback
-    let change_label_callback = |context: Context| {
+// First we write the mirroring on_value_change callback
+let change_label_callback = |context: Context| {
 
-        let input_state = context.state_tree.get_mut("my_input")
-            .as_text_input_mut();
-        let text = input_state.get_text();
-        let label_state = context.state_tree.get_mut("my_label").as_label_mut();
-        label_state.set_text(text);
-        label_state.update(context.scheduler);
-        false
-    };
-    let callback_config =
-        CallbackConfig::from_on_value_change(Box::new(change_label_callback));
-    scheduler.update_callback_config("my_input", callback_config);
+    let input_state = context.state_tree.get_mut("my_input")
+        .as_text_input_mut();
+    let text = input_state.get_text();
+    let label_state = context.state_tree.get_mut("my_label").as_label_mut();
+    label_state.set_text(text);
+    label_state.update(context.scheduler);
+    false
+};
 
-    // Now we write the confirming on_keyboard_enter callback
-    let confirm_label_callback = |context: Context| {
+// Now we write the confirming on_keyboard_enter callback
+let confirm_label_callback = |context: Context| {
 
-        let input_state = context.state_tree.get_mut("my_input")
-            .as_text_input_mut();
-        let text = format!("{} CONFIRMED!", input_state.get_text());
-        let label_state = context.state_tree.get_mut("my_label").as_label_mut();
-        label_state.set_text(text);
-        label_state.update(context.scheduler);
-        false
-    };
-    let callback_config =
-        CallbackConfig::from_on_keyboard_enter(Box::new(confirm_label_callback));
-    scheduler.update_callback_config("my_input", callback_config);
+    let input_state = context.state_tree.get_mut("my_input")
+        .as_text_input_mut();
+    let text = format!("{} CONFIRMED!", input_state.get_text());
+    let label_state = context.state_tree.get_mut("my_label").as_label_mut();
+    label_state.set_text(text);
+    label_state.update(context.scheduler);
+    false
+};
 ```
 ![text_input_4](https://user-images.githubusercontent.com/40169436/187175879-ecd9c3bc-932b-41fb-9029-bbe4ca707abc.gif)
 
