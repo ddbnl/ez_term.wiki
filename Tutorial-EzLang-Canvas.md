@@ -55,7 +55,9 @@ state.set_contents(content);
 
 ![canvas_2](https://user-images.githubusercontent.com/40169436/187252392-64e7b732-ac4a-45f6-b491-9e13e4549741.PNG)
 
+This covers our widget overview. Next we'll look at how to bind properties to other properties in EzLang.
+
 
 # Continue
 
-The general tutorial continues with: [[EzLang Sizing|Tutorial-EzLang-Sizing]].
+The general tutorial continues with: [[EzLang Property Binding|Tutorial-EzLang-Property-Binding]].
