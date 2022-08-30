@@ -1,3 +1,5 @@
+### Binds
+
 It is possible to bind one property to another in EzLang, as long as the properties are of the
 same type (you can find the type of each property in the Reference section). The exception is the String
 type property (for example the 'text' property of a label): you can bind any type of property
@@ -28,8 +30,11 @@ Here is an example of binding the width of one widget to another:
 ![42_ez_lang_bindprop](https://user-images.githubusercontent.com/40169436/187415851-38b2287e-03f2-421b-a8ef-2eecf8bb18f1.PNG)
 
 
-To bind one property to another, simply refer to that property instead of providing a value.
-The syntax to do this is a full or relative path to the property you want to bind to.
+As you can see, to bind one property to another, simply refer to that property instead of providing a value.
+
+### Referencing properties
+
+The syntax to reference properties is either a full or relative path to the property you want to bind to.
 To provide an absolute path start with "root.", e.g.:
 ```YAML
 width: root.layout_1.layout_2.label_1.width
@@ -79,6 +84,7 @@ bound:
 ```
 ![43_ez_lang_bindprop](https://user-images.githubusercontent.com/40169436/187415896-7272957b-33f9-4be2-8cfc-ccb4a43faf34.PNG)
 
+### Property type overview
 
 Finally, here is an overview of the property types used by EzTerm (the type of each property can be found in the reference section):
 
