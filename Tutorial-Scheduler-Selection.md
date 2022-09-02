@@ -61,4 +61,4 @@ run(root_widget, state_tree, scheduler)
 
 # Continue
 
-The general tutorial continues with: [[Staic global (key)binds|Tutorial-Static-Global-Binds]].
+The general tutorial continues with: [[Default global (key)binds|Tutorial-Default-Global-Binds]].
