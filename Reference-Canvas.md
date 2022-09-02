@@ -76,7 +76,7 @@ run(root_widget, state_tree, scheduler);
 ```
 
 
-# 2 Default callbacks implementations
+# Default callbacks implementations
 
 The Canvas widget does not have any default callback implementations.
 
