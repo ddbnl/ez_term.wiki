@@ -2,7 +2,6 @@ Method that allows you to schedule a closure or function for recurring execution
 executed on an interval as long as the function keeps returning true.
 Only intended for code that returns immediately (like manipulating the UI); to run blocking
 app-code, use schedule threaded.
-For more a tutorial see: [Recurring execution](#scheduler_tasks_recurring)
 
 # Parameters:
 
