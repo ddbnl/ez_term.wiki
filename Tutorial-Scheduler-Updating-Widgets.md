@@ -50,4 +50,4 @@ widget_1, and the height of widget_1 changes, then widget_2 will be updated auto
 
 # Continue
 
-The general tutorial continues with: [[Updating widgets|Tutorial-Scheduler-Selection]].
+The general tutorial continues with: [[Managing selection|Tutorial-Scheduler-Selection]].
