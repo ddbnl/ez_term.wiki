@@ -35,4 +35,4 @@ state.size.height.bind(Box::new(my_callback), &mut scheduler);
 
 # Continue
 
-The general tutorial continues with: [[Scheduled Tasks|Tutorial-Tasks]].
+The general tutorial continues with: [[Scheduled Tasks|Tutorial-Scheduler-Tasks]].
