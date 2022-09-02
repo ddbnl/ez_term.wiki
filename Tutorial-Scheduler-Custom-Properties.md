@@ -29,6 +29,7 @@ Now the .ez file, where we bind the custom property to the progress bar:
     - ProgressBar:
         value: properties.my_progress
 ```
+
 ![52_scheduler_custom_prop](https://user-images.githubusercontent.com/40169436/188166087-5205907f-0b61-434f-8662-219377fcc8d6.png)
 
 Using the above code, we have created and bound a custom property. Let's look at how to actually
@@ -97,6 +98,7 @@ property, and binding it to the UI for automatic updates.
 
 You can access custom properties outside of threads through the scheduler.get_property(name)
 and scheduler.get_property_mut(name) methods:
+
 ![53_scheduler_custom_prop](https://user-images.githubusercontent.com/40169436/188166134-41d55703-1fd0-45ec-a313-ed1a1395f348.gif)
 
 ```RUST
