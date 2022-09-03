@@ -79,6 +79,45 @@
 <details>
   <summary>Examples</summary>
 </details>
+
 <details>
-  <summary>Reference</summary>
+<summary>
+[[Reference|Reference]]
+</summary>
+ [[Widgets|Reference-Widgets]]<br>
+  [[Common Properties|Reference-Common-Properties]]<br>
+  [[Label|Reference-Label]]<br>
+  [[Text Input|Reference-Text-Input]]<br>
+  [[Button|Reference-Button]]<br>
+  [[Checkbox|Reference-Checkbox]]<br>
+  [[Radio button|Reference-Radio-Button]]<br>
+  [[Dropdown|Reference-Dropdown]]<br>
+  [[Slider|Reference-Slider]]<br>
+  [[Canvas|Reference-Canvas]]<br>
+ [[Scheduler|Reference-Scheduler]]<br>
+  [[Schedule once|Reference-Scheduler-Schedule-Once]]<br>
+  [[Schedule Recurring|Reference-Scheduler-Schedule-Recurring]]<br>
+  [[Schedule Threaded|Reference-Scheduler-Schedule-Threaded]]<br>
+  [[Cancel Task|Reference-Scheduler-Cancel-Task]]<br>
+  [[Cancel Recurring Task|Reference-Scheduler-Cancel-Recurring-Task]]<br>
+  [[Create Widget|Reference-Scheduler-Create-Widget]]<br>
+  [[Remove Widget|Reference-Scheduler-Remove-Widget]]<br>
+  [[Select Widget|Reference-Scheduler-Set-Selected-Widget]]<br>
+  [[Deselect Widget|Reference-Scheduler-Deselect-Widget]]<br>
+  [[Update Widget|Reference-Scheduler-Update-Widget]]<br>
+  [[Force Redraw|Reference-Scheduler-Force-Redraw]]<br>
+  [[Open Modal|Reference-Scheduler-Open-Modal]]<br>
+  [[Dismiss Modal|Reference-Scheduler-Dismiss-Modal]]<br>
+  [[Bind Global Key|Reference-Scheduler-Bind-Global-Key]]<br>
+  [[Remove Global Key|Reference-Scheduler-Remove-Global-Key]]<br>
+  [[Clear Global Keys|Reference-Scheduler-Clear-Global-Keys]]<br>
+  [[Bind Property|Reference-Scheduler-Bind-Property]]<br>
+  [[Create Custom Properties|Reference-Scheduler-Create-Custom-Properties]]<br>
+  [[Get Property|Reference-Scheduler-Get-Property]]<br>
+  [[Get Property Mut|Reference-Scheduler-Get-Property-Mut]]<br>
+  [[Overwrite Callback Config|Reference-Scheduler-Overwrite-Callback-Config]]<br>
+  [[Update Callback Config|Reference-Scheduler-Update-Callback-Config]]<br>
+  [[Exit|Reference-Scheduler-Exit]]<br>
+ 
+
 </details>
