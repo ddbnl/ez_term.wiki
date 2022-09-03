@@ -95,7 +95,7 @@
   [[Slider|Reference-Slider]]<br>
   [[Canvas|Reference-Canvas]]<br>
  [[Scheduler|Reference-Scheduler]]<br>
-  [[Schedule once|Reference-Scheduler-Schedule-Once]]<br>
+  [[Schedule once|Reference-Scheduler-Schedule-Once]]<br>
   [[Schedule Recurring|Reference-Scheduler-Schedule-Recurring]]<br>
   [[Schedule Threaded|Reference-Scheduler-Schedule-Threaded]]<br>
   [[Cancel Task|Reference-Scheduler-Cancel-Task]]<br>
