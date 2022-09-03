@@ -98,14 +98,14 @@
  [[Widget: Slider|Examples-Widgets-Slider]]<br>
  [[Widget: Progress Bar|Examples-Widgets-Progress-Bar]]<br>
  [[Widget: Canvas|Examples-Widgets-Canvas]]<br>
- [[Scheduler: Schedule once|Examples-Scheduler-Schedule-Once]]<br>
- [[Scheduler: Schedule once from callback|Examples-Scheduler-Schedule-Once-Callback]]<br>
- [[Scheduler: Schedule recurring|Examples-Scheduler-Schedule-Recurring]]<br>
- [[Scheduler: Schedule Recurring From Callback|Examples-Scheduler-Schedule-Recurring-Callback]]<br>
- [[Scheduler: Schedule Threaded State Tree|Examples-Scheduler-Schedule-Threaded-State-Tree]]<br>
- [[Scheduler: Schedule Threaded Custom Property|Examples-Scheduler-Schedule-Threaded-Custom-Property]]<br>
- [[Scheduler: Schedule Create Widgets|Examples-Scheduler-Schedule-Create-Widgets]]<br>
- [[Scheduler: Schedule Modal Popup|Examples-Scheduler-Schedule-Modal-Popup]]<br>
+ [[Scheduler: Schedule Once|Examples-Scheduler-Schedule-Once]]<br>
+ [[Scheduler: Schedule Once Callback|Examples-Scheduler-Schedule-Once-Callback]]<br>
+ [[Scheduler: Schedule Recurring|Examples-Scheduler-Schedule-Recurring]]<br>
+ [[Scheduler: Schedule Recurring Callback|Examples-Scheduler-Schedule-Recurring-Callback]]<br>
+ [[Scheduler: Threaded Task State Tree|Examples-Scheduler-Schedule-Threaded-State-Tree]]<br>
+ [[Scheduler: Threaded Task Custom Property|Examples-Scheduler-Schedule-Threaded-Custom-Property]]<br>
+ [[Scheduler: Create Widgets|Examples-Scheduler-Schedule-Create-Widgets]]<br>
+ [[Scheduler: Modal Popup|Examples-Scheduler-Schedule-Modal-Popup]]<br>
 </details>
 
 <details>
