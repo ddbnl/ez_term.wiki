@@ -111,7 +111,7 @@
   [[Bind Global Key|Reference-Scheduler-Bind-Global-Key]]<br>
   [[Remove Global Key|Reference-Scheduler-Remove-Global-Key]]<br>
   [[Clear Global Keys|Reference-Scheduler-Clear-Global-Keys]]<br>
-  [[Bind Property|Reference-Scheduler-Bind-Property]]<br>
+  [[Bind Property|Reference-Scheduler-Bind-Property-Callback]]<br>
   [[Create Custom Properties|Reference-Scheduler-Create-Custom-Properties]]<br>
   [[Get Property|Reference-Scheduler-Get-Property]]<br>
   [[Get Property Mut|Reference-Scheduler-Get-Property-Mut]]<br>
