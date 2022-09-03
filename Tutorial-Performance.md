@@ -12,6 +12,6 @@ use a threaded task for all functions that block, such as longer running functio
 
 This ends the tutorial. 
 
-To see more EzTerm in action, see the [[Reference|Reference]]. 
+To see more EzTerm in action, see the [[Examples|Examples]]. 
 
-For the details on all widgets, properties and callbacks, see [[Examples|Examples]].
+For the details on all widgets, properties and callbacks, see [[Reference|Reference]].
