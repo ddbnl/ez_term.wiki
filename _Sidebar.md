@@ -104,7 +104,7 @@
  [[Scheduler: Schedule Recurring Callback|Examples-Scheduler-Schedule-Recurring-Callback]]<br>
  [[Scheduler: Threaded Task State Tree|Examples-Scheduler-Schedule-Threaded-State-Tree]]<br>
  [[Scheduler: Threaded Task Custom Property|Examples-Scheduler-Schedule-Threaded-Custom-Property]]<br>
- [[Scheduler: Create Widgets|Examples-Scheduler-Schedule-Create-Widgets]]<br>
+ [[Scheduler: Create Widgets|Examples-Scheduler-Create-Widget]]<br>
  [[Scheduler: Modal Popup|Examples-Scheduler-Modal-Popup]]<br>
 </details>
 
