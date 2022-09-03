@@ -1,0 +1,1 @@
+In this section we'll find an explanation and short example of each method available from the scheduler.
