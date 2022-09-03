@@ -1,0 +1,1 @@
+In this section we'll show an example showcase for each widget, layout mode and scheduler function. 
