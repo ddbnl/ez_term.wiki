@@ -3,14 +3,15 @@ As long as the click is not released, the widget will receive a new event every 
 cursor changes position. 
 
 The callback receives two extra arguments: one is the previous drag position, and one is the current drag position.
-The previous drag position argument is an Option<Coordinates>; on the very first drag event,
+The previous drag position argument is an Option<IsizeCoordinates>; on the very first drag event,
 the previous drag position will be None. This is how you know the drag is new. Subsequently,
-the previous drag position will contain Coordinates. Because you have both the current and the
-previous coodinates, you know which direction the drag is going.
+the previous drag position will contain IsizeCoordinates. Because you have both the current and the
+previous IsizeCoordinates, you know which direction the drag is going.
+
 The coordinates are relative to the widget. So if the coordinates are (3, 2), it means the
 click was located in the widget on the third pixel from the left and the second pixel from the
-top. It is possible for drag coordinates to be negative, which means the drag is occuring to the left of, 
-or above, the widget. The coordinates can also be larger than the widget, which means the drag is occuring to
+top. It is possible for drag coordinates to be negative, which means the drag is occurring to the left of, 
+or above, the widget. The coordinates can also be larger than the widget, which means the drag is occurring to
 the right of, or below, the widget. You can access the coordinates through 'mouse_pos.x' and 'mouse_pos.y'.
 
 
@@ -20,8 +21,8 @@ To set this callback with a closure:
 use ez_term::*;
 let (root_widget, mut state_tree, mut scheduler) = load_ui();
 
-let my_callback = move |context: Context, previous_mouse_pos: Option<Coordinates>,
-                        mouse_pos: Coordinates| {
+let my_callback = move |context: Context, previous_mouse_pos: Option<IsizeCoordinates>,
+                        mouse_pos: IsizeCoordinates| {
 
     true
 };
@@ -35,8 +36,8 @@ To set this callback with a function:
 use ez_term::*;
 let (root_widget, mut state_tree, mut scheduler) = load_ui();
 
-fn my_callback(context: Context, previous_mouse_pos: Option<Coordinates>,
-               mouse_pos: Coordinates) -> bool {
+fn my_callback(context: Context, previous_mouse_pos: Option<IsizeCoordinates>,
+               mouse_pos: IsizeCoordinates) -> bool {
 
     true
 };
